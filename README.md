@@ -10,13 +10,13 @@ Available in Roman Urdu, English and Urdu.
 - Default appearance: **System** (automatic) — dark on dark-mode devices,
   light on light-mode devices. Visitors can switch to Dark or Light on the page.
 
-## Content
-- Software repair course modules
-- Official firmware and flash safety
-- Drivers and PC setup
-- Diagnostics and error codes
-- Brand guides (Samsung, Apple, Xiaomi, OPPO, Vivo, Tecno/Infinix/itel and more)
-- Professional services and contact
+## Content (functional academy)
+- Dashboard with live progress
+- 8 courses with 32 openable lessons and complete-marking
+- 20 brand guides (Samsung, Apple, Xiaomi, OPPO, Vivo, Tecno/Infinix/itel and more)
+- Searchable glossary (24 terms) and global search
+- Reference: common problems, safe ADB commands, phone-buy checklist
+- Services, settings (theme/appearance/language), mobile bottom navigation
 
 ## To finish
 - Add the WhatsApp number to the contact button in `index.html` (`#waBtn`);
